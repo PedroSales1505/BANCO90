@@ -1,0 +1,12 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+:root {
+    --Brown: #302727;
+    --Red: #ba2d2d;
+    --DarkOrange: #f2511b;
+    --Orange: #f2861b;
+    --Yellow: #c7c730;
+}
